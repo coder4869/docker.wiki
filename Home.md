@@ -1,7 +1,6 @@
 Welcome to the docker wiki!
-```
+
 注：若无法从[官网](https://www.docker.com/)下载相关资源，可以到[备份云盘](http://pan.baidu.com/s/1c1NLAdq)下载。
-```
 
 [Docker](https://www.docker.com/)是一个开源的应用容器引擎，提供了一种打包输送运行任意应用的容器解决方案。适应于开发、运维、测试等场景。由docker公司基于golang实现的，目前原生支持linux平台，要在windows和mac上安装docker，需要借助官方的toolbox。
 
