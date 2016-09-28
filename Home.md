@@ -10,3 +10,7 @@ Docker Client: 支持Linux/Windows/Mac OS；
 Docker Host: 对Linux而言就是系统本身，对Windows/Mac OS而言是Liunx VM；
 Docker daemon：在Linux上可以直接运行，对Windows/Mac OS需要借助Liunx VM；
 ```
+
+### 1.准备
+注册Docker账号: https://cloud.docker.com/
+登录Docker账号：https://cloud.docker.com/login
