@@ -12,6 +12,5 @@ Docker daemon：在Linux上可以直接运行，对Windows/Mac OS需要借助Liu
 ```
 
 ### 1.准备
-=======
-*注册Docker账号: https://cloud.docker.com/
-*登录Docker账号：https://cloud.docker.com/login
+* 注册Docker账号: https://cloud.docker.com/
+* 登录Docker账号：https://cloud.docker.com/login
