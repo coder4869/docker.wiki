@@ -1,6 +1,8 @@
 Welcome to the docker wiki!
 
-[Docker](https://www.docker.com/)是一个开源的应用容器引擎，提供了一种打包输送运行任意应用的容器解决方案。适应于开发、运维、测试等场景。由docker公司基于golang实现的，目前原生支持linux平台，要在windows和mac上安装docker，需要借助官方的toolbox。[Docker各部分目前对系统的支持情况](https://github.com/coder4869/docker/blob/master/1.Docker-Env-Support.png)如下：
+[Docker](https://www.docker.com/)是一个开源的应用容器引擎，提供了一种打包输送运行任意应用的容器解决方案。适应于开发、运维、测试等场景。由docker公司基于golang实现的，目前原生支持linux平台，要在windows和mac上安装docker，需要借助官方的toolbox。
+
+Docker由Client+Server+daemon组成。[Docker各部分目前对系统的支持情况](https://github.com/coder4869/docker/blob/master/1.Docker-Env-Support.png)如下：
 ```
 Docker Client: 支持Linux/Windows/Mac OS；
 Docker Host: 对Linux而言就是系统本身，对Windows/Mac OS而言是Liunx VM；
